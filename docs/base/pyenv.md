@@ -20,13 +20,13 @@ eval "$(pyenv init - zsh)"
 
 先读上游 [Suggested build environment](https://github.com/pyenv/pyenv/wiki#suggested-build-environment)，按本机架构和目标 Python 确认编译依赖；CLT 和 Homebrew 库必须进入依赖清单，不能带着黑名单直接运行一串 brew install。
 
-2026-08-31 上游 macOS 构建环境示例为：
+2026-11-25 核验的 CPython `3.15.2` 构建定义优先选择 OpenSSL 3 和 Tcl/Tk 9。使用这一目标版本时，可从以下 Homebrew 依赖中补齐缺项。[pyenv 构建定义](https://github.com/pyenv/pyenv/blob/v2.8.15/plugins/python-build/share/python-build/3.15.2) · [Homebrew Tcl/Tk](https://formulae.brew.sh/formula/tcl-tk)
 
 ```sh
-brew install openssl@3 readline sqlite3 xz tcl-tk@8 libb2 zstd zlib pkgconfig
+brew install openssl@3 readline sqlite3 xz tcl-tk libb2 zstd zlib pkgconfig
 ```
 
-这是构建依赖示例，不是无条件全装指令：先核验目标 Python 的需求和本机已有库，再把实际缺项纳入允许依赖。上游特别提示不同 Python 版本对 OpenSSL、Tcl/Tk 的兼容性有差异；不能自行把 `openssl@3` 换成新主版本，或忽略黑名单运行整行。
+其他 Python 版本以各自的构建定义为准。上游通用说明同时列出 `openssl@3` 和 `openssl`，后者目前指向 `openssl@4`。有些目标需要 `tcl-tk@8`，应按对应版本的兼容性选择。[pyenv 构建环境](https://github.com/pyenv/pyenv/wiki#suggested-build-environment) · [Homebrew OpenSSL 4](https://formulae.brew.sh/formula/openssl@4)
 
 `pyenv install --list` 查看可安装版本，选项目约束内的稳定版本。用 `pyenv install -s <完整版本>` 安装，首次新环境可 `pyenv global <完整版本>`。这些占位符都须替换，不能固定为文档生成日的“最新版本”。已有全局版本可用时保留，不改项目 `.python-version`。
 

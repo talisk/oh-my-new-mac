@@ -4,13 +4,13 @@
 
 ## 安装与配置
 
-核验时上游 quick start 使用：
+按 npm 的 `latest` 安装。2026-11-25 核验为 `1.6.0`。[官方安装说明](https://docs.pi.dev/latest/quickstart) · [Pi 发布记录](https://pi.dev/changelog)
 
 ```sh
-npm install -g --ignore-scripts @earendil-works/pi-coding-agent
+npm install -g --ignore-scripts @earendil-works/pi-coding-agent@latest
 ```
 
-`--ignore-scripts` 来自上游建议。当前 [package.json](https://github.com/earendil-works/pi/blob/main/packages/coding-agent/package.json) 要求 Node `>=22.19.0`；实际执行时重新读取 engines，再选择满足项目约束的受支持 Node。若 Node 被排除或版本不足，按依赖/冲突策略处理，不暗中升级所有 Node 环境。
+`--ignore-scripts` 来自上游建议。npm 发行包的最低 Node 要求是 `>=22.19.0`。执行时用 `npm view @earendil-works/pi-coding-agent@latest engines` 再核对，选择满足所选项目约束的受支持 Node。若 Node 被排除或版本不足，按依赖和冲突策略处理。
 
 也有 [pi.dev](https://pi.dev/) 官方安装渠道；采用时先核验当期说明，不与 npm 双装。启动 `pi` 后通过 `/login` 选择账户；保留用户/项目 `.pi` 配置、扩展和已有提供方。不自动安装第三方扩展。
 
@@ -20,4 +20,4 @@ npm install -g --ignore-scripts @earendil-works/pi-coding-agent
 
 `auto` 下发现旧包，保留兼容可用版本。需要迁移时先检查两个包的 `pi` 命令冲突与官方迁移说明；不能为了 npm 安装成功而强制覆盖旧链接。无法无损迁移则记录跳过，继续其他工具。
 
-核验日期：2026-08-31。执行时重新核验当前官方说明；已有环境按 [选择与冲突规则](../guides/selection-and-conflicts.md) 处理。
+已有环境按[选择与冲突规则](../guides/selection-and-conflicts.md)处理。

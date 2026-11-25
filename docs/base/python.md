@@ -10,7 +10,7 @@
 
 ## 默认版本与项目隔离
 
-优先项目 `requires-python`/`.python-version`，其次已有受支持且满足所选 CLI 的版本，新环境才解析当前稳定版本。global 是用户默认，不是改系统 Python。不要把“统一”理解为覆盖 `/usr/bin` 或修改所有项目的版本文件。
+优先项目 `requires-python` 或 `.python-version`，其次复用受支持且满足所选 CLI 的现有版本。新环境从官方发布列表选择兼容的最新稳定版，2026-11-25 核验为 `3.15.2`。`pyenv global` 设置用户默认版本，项目仍可用自己的版本文件固定解释器。[官方发布列表](https://www.python.org/downloads/) · [3.15.2 发行说明](https://www.python.org/downloads/release/python-3152/)
 
 选择 pyenv + uv 后，在临时目录中通过明确解释器创建环境：
 
