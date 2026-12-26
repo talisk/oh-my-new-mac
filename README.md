@@ -23,10 +23,10 @@ agent 先盘点并展示分类工具列表，再确认范围、完成安装配�
 | 分类 | 内容 |
 |---|---|
 | [基础环境](docs/base/README.md) | Homebrew、Apple CLT、Git、nvm/Node、pyenv/Python/uv、pipx |
-| [AI tools](docs/ai-tools/README.md) | Kimi Code、Codex、Grok、Claude Code、Pi、OpenCode、Cursor CLI、Gemini |
+| [AI tools](docs/ai-tools/README.md) | Kimi Code、Codex、Grok、Claude Code、Pi、OpenCode、Cursor CLI、Gemini、Antigravity CLI、Hermes Agent |
 | [实用脚本](docs/scripts/README.md) | 多目录异步删除、CLI 升级维护 |
 | [CLI 工具](docs/cli-tools/README.md) | yazi、glow、ripgrep、fd、fzf、zoxide、radio-active、spotatui、FFmpeg、mpv、yt-dlp、surge、PicGo Core |
-| [GUI 应用](docs/gui-apps/README.md) | Otty、Warp、Zed、Chrome、Codex Desktop、Cursor Desktop、Caffeine、Amphetamine |
+| [GUI 应用](docs/gui-apps/README.md) | Otty、Warp、Zed、Chrome、Codex Desktop、Cursor Desktop、Caffeine、Amphetamine、Vibe Usage、T3 Code、Tailscale、Todos |
 
 完整条目以当前仓库的 [docs 总目录](docs/README.md) 和分类 README 为准，用户可持续扩充。共享流程放在 `docs/guides/`。这不是 `install-all.sh` / Brewfile 包装，`utilities/` 仅存放用户可选的实用脚本实现。
 

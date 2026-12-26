@@ -13,6 +13,7 @@
 | `cursor-cli` | [Cursor Agent / CLI](cursor-cli.md) | cursor-agent、Cursor CLI | 当前命令 agent，与桌面 cursor 分开 |
 | `gemini` | [Gemini CLI](gemini.md) | gemini-cli、gemini | Brew/npm 单渠道 |
 | `antigravity-cli` | [Google Antigravity CLI](antigravity-cli.md) | agy、Antigravity CLI | Google 官方原生安装器，使用内建更新器 |
+| `hermes-agent` | [Hermes Agent](hermes-agent.md) | hermes、Hermes Agent | Nous Research 自进化 Agent；官方脚本或 Brew，注意依赖与网关边界 |
 
 展示时明确区分 Codex CLI/桌面版、Cursor CLI/桌面版。裸名称 `Cursor` 没有上下文时要消歧；不能一次选择暗中变成两个工具。安装不包含账号登录完成、API key 配置或计费请求。
 
